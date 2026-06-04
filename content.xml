@@ -10,11 +10,11 @@
 <odeResources>
   <odeResource>
     <key>odeId</key>
-    <value>20260604112531VTTGRG</value>
+    <value>20260604134908V250R1</value>
   </odeResource>
   <odeResource>
     <key>odeVersionId</key>
-    <value>20260604112531TYQSUR</value>
+    <value>20260604134908MUDU6P</value>
   </odeResource>
   <odeResource>
     <key>exe_version</key>
@@ -41,7 +41,11 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odeProperty>
   <odeProperty>
     <key>pp_license</key>
-    <value>Creative Commons: Reconocimiento - no comercial - compartir igual 4.0 </value>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
   </odeProperty>
   <odeProperty>
     <key>pp_theme</key>
@@ -53,7 +57,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odeProperty>
   <odeProperty>
     <key>pp_modified</key>
-    <value>1780565120382</value>
+    <value>1780573647137</value>
   </odeProperty>
   <odeProperty>
     <key>pp_addExeLink</key>
@@ -86,7 +90,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
 </odeProperties>
 <odeNavStructures>
 <odeNavStructure>
-  <odePageId>page-mpzahzqx-nsowzkp64</odePageId>
+  <odePageId>page-mpzfj6xp-r2l0xdtb3</odePageId>
   <odeParentPageId></odeParentPageId>
   <pageName>Let&apos;s describe!!!!!</pageName>
   <odeNavStructureOrder>0</odeNavStructureOrder>
@@ -130,7 +134,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odeNavStructureProperties>
   <odePagStructures>
     <odePagStructure>
-      <odePageId>page-mpzahzqx-nsowzkp64</odePageId>
+      <odePageId>page-mpzfj6xp-r2l0xdtb3</odePageId>
       <odeBlockId>block-mpxtnlv4-38vlewz04</odeBlockId>
       <blockName></blockName>
       <iconName></iconName>
@@ -159,7 +163,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzqx-nsowzkp64</odePageId>
+          <odePageId>page-mpzfj6xp-r2l0xdtb3</odePageId>
           <odeBlockId>block-mpxtnlv4-38vlewz04</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv5-igc8wr5qh</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -187,7 +191,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odeComponents>
     </odePagStructure>
     <odePagStructure>
-      <odePageId>page-mpzahzqx-nsowzkp64</odePageId>
+      <odePageId>page-mpzfj6xp-r2l0xdtb3</odePageId>
       <odeBlockId>block-1780480120110-mh25ddib9</odeBlockId>
       <blockName>Texto</blockName>
       <iconName></iconName>
@@ -216,7 +220,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzqx-nsowzkp64</odePageId>
+          <odePageId>page-mpzfj6xp-r2l0xdtb3</odePageId>
           <odeBlockId>block-1780480120110-mh25ddib9</odeBlockId>
           <odeIdeviceId>idevice-1780480120104-wtu4lf5sb</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -245,7 +249,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odePagStructures>
 </odeNavStructure>
 <odeNavStructure>
-  <odePageId>page-mpzahzr0-l7iqzxumt</odePageId>
+  <odePageId>page-mpzfj6xw-oulu41376</odePageId>
   <odeParentPageId></odeParentPageId>
   <pageName>Introducción</pageName>
   <odeNavStructureOrder>1</odeNavStructureOrder>
@@ -281,7 +285,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odeNavStructureProperties>
   <odePagStructures>
     <odePagStructure>
-      <odePageId>page-mpzahzr0-l7iqzxumt</odePageId>
+      <odePageId>page-mpzfj6xw-oulu41376</odePageId>
       <odeBlockId>block-mpxtnlv5-awr7brh69</odeBlockId>
       <blockName>Introducción</blockName>
       <iconName></iconName>
@@ -310,7 +314,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzr0-l7iqzxumt</odePageId>
+          <odePageId>page-mpzfj6xw-oulu41376</odePageId>
           <odeBlockId>block-mpxtnlv5-awr7brh69</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv5-xuszk5zr1</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -337,8 +341,8 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odePagStructures>
 </odeNavStructure>
 <odeNavStructure>
-  <odePageId>page-mpzahzr1-ht9folazd</odePageId>
-  <odeParentPageId>page-mpzahzr0-l7iqzxumt</odeParentPageId>
+  <odePageId>page-mpzfj6xx-b5colc10y</odePageId>
+  <odeParentPageId>page-mpzfj6xw-oulu41376</odeParentPageId>
   <pageName>Actividades</pageName>
   <odeNavStructureOrder>0</odeNavStructureOrder>
   <odeNavStructureProperties>
@@ -373,7 +377,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odeNavStructureProperties>
   <odePagStructures>
     <odePagStructure>
-      <odePageId>page-mpzahzr1-ht9folazd</odePageId>
+      <odePageId>page-mpzfj6xx-b5colc10y</odePageId>
       <odeBlockId>block-mpxtnlv6-ybk1c02gx</odeBlockId>
       <blockName>Actividades</blockName>
       <iconName></iconName>
@@ -402,7 +406,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzr1-ht9folazd</odePageId>
+          <odePageId>page-mpzfj6xx-b5colc10y</odePageId>
           <odeBlockId>block-mpxtnlv6-ybk1c02gx</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-1og5d59ul</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -435,7 +439,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odePagStructures>
 </odeNavStructure>
 <odeNavStructure>
-  <odePageId>page-mpzahzr2-8yzcfy0q5</odePageId>
+  <odePageId>page-mpzfj6xy-uhd40474a</odePageId>
   <odeParentPageId></odeParentPageId>
   <pageName>Empecemos a describir</pageName>
   <odeNavStructureOrder>2</odeNavStructureOrder>
@@ -471,7 +475,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odeNavStructureProperties>
   <odePagStructures>
     <odePagStructure>
-      <odePageId>page-mpzahzr2-8yzcfy0q5</odePageId>
+      <odePageId>page-mpzfj6xy-uhd40474a</odePageId>
       <odeBlockId>block-mpxtnlv6-bppbv3f6a</odeBlockId>
       <blockName></blockName>
       <iconName></iconName>
@@ -500,7 +504,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzr2-8yzcfy0q5</odePageId>
+          <odePageId>page-mpzfj6xy-uhd40474a</odePageId>
           <odeBlockId>block-mpxtnlv6-bppbv3f6a</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-yf9r48r1c</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -533,7 +537,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odePagStructures>
 </odeNavStructure>
 <odeNavStructure>
-  <odePageId>page-mpzahzr3-istthihdl</odePageId>
+  <odePageId>page-mpzfj6xz-irx5ted0i</odePageId>
   <odeParentPageId></odeParentPageId>
   <pageName>Actividades</pageName>
   <odeNavStructureOrder>3</odeNavStructureOrder>
@@ -569,7 +573,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odeNavStructureProperties>
   <odePagStructures>
     <odePagStructure>
-      <odePageId>page-mpzahzr3-istthihdl</odePageId>
+      <odePageId>page-mpzfj6xz-irx5ted0i</odePageId>
       <odeBlockId>block-mpxtnlv6-8gz022jjt</odeBlockId>
       <blockName>Actividades</blockName>
       <iconName></iconName>
@@ -598,7 +602,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzr3-istthihdl</odePageId>
+          <odePageId>page-mpzfj6xz-irx5ted0i</odePageId>
           <odeBlockId>block-mpxtnlv6-8gz022jjt</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-q8suxncrb</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -627,8 +631,8 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odePagStructures>
 </odeNavStructure>
 <odeNavStructure>
-  <odePageId>page-mpzahzr6-xaaz9yqhq</odePageId>
-  <odeParentPageId>page-mpzahzr3-istthihdl</odeParentPageId>
+  <odePageId>page-mpzfj6y1-4sryn7c01</odePageId>
+  <odeParentPageId>page-mpzfj6xz-irx5ted0i</odeParentPageId>
   <pageName>Mix and Match</pageName>
   <odeNavStructureOrder>0</odeNavStructureOrder>
   <odeNavStructureProperties>
@@ -663,7 +667,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odeNavStructureProperties>
   <odePagStructures>
     <odePagStructure>
-      <odePageId>page-mpzahzr6-xaaz9yqhq</odePageId>
+      <odePageId>page-mpzfj6y1-4sryn7c01</odePageId>
       <odeBlockId>block-mpxtnlv6-giwg6gb06</odeBlockId>
       <blockName>Actividad</blockName>
       <iconName></iconName>
@@ -692,7 +696,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzr6-xaaz9yqhq</odePageId>
+          <odePageId>page-mpzfj6y1-4sryn7c01</odePageId>
           <odeBlockId>block-mpxtnlv6-giwg6gb06</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-nvfeoqiqr</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -722,7 +726,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odeComponents>
     </odePagStructure>
     <odePagStructure>
-      <odePageId>page-mpzahzr6-xaaz9yqhq</odePageId>
+      <odePageId>page-mpzfj6y1-4sryn7c01</odePageId>
       <odeBlockId>block-mpxtnlv6-zr4slhm9s</odeBlockId>
       <blockName>Criterios de Evaluación</blockName>
       <iconName></iconName>
@@ -751,7 +755,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzr6-xaaz9yqhq</odePageId>
+          <odePageId>page-mpzfj6y1-4sryn7c01</odePageId>
           <odeBlockId>block-mpxtnlv6-zr4slhm9s</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-zg8fjeh26</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -776,7 +780,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odeComponents>
     </odePagStructure>
     <odePagStructure>
-      <odePageId>page-mpzahzr6-xaaz9yqhq</odePageId>
+      <odePageId>page-mpzfj6y1-4sryn7c01</odePageId>
       <odeBlockId>block-mpxtnlv6-63nxmf234</odeBlockId>
       <blockName>Herramienta de evaluación</blockName>
       <iconName></iconName>
@@ -805,7 +809,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzr6-xaaz9yqhq</odePageId>
+          <odePageId>page-mpzfj6y1-4sryn7c01</odePageId>
           <odeBlockId>block-mpxtnlv6-63nxmf234</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-j0m1k70db</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -834,8 +838,8 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odePagStructures>
 </odeNavStructure>
 <odeNavStructure>
-  <odePageId>page-mpzahzr7-4lz460m6t</odePageId>
-  <odeParentPageId>page-mpzahzr3-istthihdl</odeParentPageId>
+  <odePageId>page-mpzfj6y2-tl51i8029</odePageId>
+  <odeParentPageId>page-mpzfj6xz-irx5ted0i</odeParentPageId>
   <pageName>Gallery Walk</pageName>
   <odeNavStructureOrder>1</odeNavStructureOrder>
   <odeNavStructureProperties>
@@ -870,7 +874,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odeNavStructureProperties>
   <odePagStructures>
     <odePagStructure>
-      <odePageId>page-mpzahzr7-4lz460m6t</odePageId>
+      <odePageId>page-mpzfj6y2-tl51i8029</odePageId>
       <odeBlockId>block-mpxtnlv6-gowjcn827</odeBlockId>
       <blockName>Actividad</blockName>
       <iconName></iconName>
@@ -899,7 +903,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzr7-4lz460m6t</odePageId>
+          <odePageId>page-mpzfj6y2-tl51i8029</odePageId>
           <odeBlockId>block-mpxtnlv6-gowjcn827</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-ifjftom5d</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -928,7 +932,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odeComponents>
     </odePagStructure>
     <odePagStructure>
-      <odePageId>page-mpzahzr7-4lz460m6t</odePageId>
+      <odePageId>page-mpzfj6y2-tl51i8029</odePageId>
       <odeBlockId>block-mpxtnlv6-cnvxbfnpk</odeBlockId>
       <blockName>Criterios de Evaluación</blockName>
       <iconName></iconName>
@@ -957,7 +961,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzr7-4lz460m6t</odePageId>
+          <odePageId>page-mpzfj6y2-tl51i8029</odePageId>
           <odeBlockId>block-mpxtnlv6-cnvxbfnpk</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-jmweesvh8</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -982,7 +986,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odeComponents>
     </odePagStructure>
     <odePagStructure>
-      <odePageId>page-mpzahzr7-4lz460m6t</odePageId>
+      <odePageId>page-mpzfj6y2-tl51i8029</odePageId>
       <odeBlockId>block-mpxtnlv6-f1gw88szg</odeBlockId>
       <blockName>Herramienta de evaluación</blockName>
       <iconName></iconName>
@@ -1011,7 +1015,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzr7-4lz460m6t</odePageId>
+          <odePageId>page-mpzfj6y2-tl51i8029</odePageId>
           <odeBlockId>block-mpxtnlv6-f1gw88szg</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-rbzwwwu4j</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -1041,8 +1045,8 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odePagStructures>
 </odeNavStructure>
 <odeNavStructure>
-  <odePageId>page-mpzahzr9-zs9kqk0a3</odePageId>
-  <odeParentPageId>page-mpzahzr3-istthihdl</odeParentPageId>
+  <odePageId>page-mpzfj6y4-nm5h3ivog</odePageId>
+  <odeParentPageId>page-mpzfj6xz-irx5ted0i</odeParentPageId>
   <pageName>Speed Descriptions</pageName>
   <odeNavStructureOrder>2</odeNavStructureOrder>
   <odeNavStructureProperties>
@@ -1077,7 +1081,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odeNavStructureProperties>
   <odePagStructures>
     <odePagStructure>
-      <odePageId>page-mpzahzr9-zs9kqk0a3</odePageId>
+      <odePageId>page-mpzfj6y4-nm5h3ivog</odePageId>
       <odeBlockId>block-mpxtnlv6-xpm8ns413</odeBlockId>
       <blockName>Actividad</blockName>
       <iconName></iconName>
@@ -1106,7 +1110,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzr9-zs9kqk0a3</odePageId>
+          <odePageId>page-mpzfj6y4-nm5h3ivog</odePageId>
           <odeBlockId>block-mpxtnlv6-xpm8ns413</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-xz1lfg41a</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -1134,7 +1138,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odeComponents>
     </odePagStructure>
     <odePagStructure>
-      <odePageId>page-mpzahzr9-zs9kqk0a3</odePageId>
+      <odePageId>page-mpzfj6y4-nm5h3ivog</odePageId>
       <odeBlockId>block-mpxtnlv6-jde0p7amq</odeBlockId>
       <blockName>Criterios de Evaluación</blockName>
       <iconName></iconName>
@@ -1163,7 +1167,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzr9-zs9kqk0a3</odePageId>
+          <odePageId>page-mpzfj6y4-nm5h3ivog</odePageId>
           <odeBlockId>block-mpxtnlv6-jde0p7amq</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-qhhrw0lfm</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -1188,7 +1192,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odeComponents>
     </odePagStructure>
     <odePagStructure>
-      <odePageId>page-mpzahzr9-zs9kqk0a3</odePageId>
+      <odePageId>page-mpzfj6y4-nm5h3ivog</odePageId>
       <odeBlockId>block-mpxtnlv6-8lgcbllc4</odeBlockId>
       <blockName>Herramienta de evaluación</blockName>
       <iconName></iconName>
@@ -1217,7 +1221,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzr9-zs9kqk0a3</odePageId>
+          <odePageId>page-mpzfj6y4-nm5h3ivog</odePageId>
           <odeBlockId>block-mpxtnlv6-8lgcbllc4</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-bp8fgex35</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -1246,8 +1250,8 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odePagStructures>
 </odeNavStructure>
 <odeNavStructure>
-  <odePageId>page-mpzahzra-d8vqkl152</odePageId>
-  <odeParentPageId>page-mpzahzr3-istthihdl</odeParentPageId>
+  <odePageId>page-mpzfj6y5-16ucuz7jv</odePageId>
+  <odeParentPageId>page-mpzfj6xz-irx5ted0i</odeParentPageId>
   <pageName>Guess Who</pageName>
   <odeNavStructureOrder>3</odeNavStructureOrder>
   <odeNavStructureProperties>
@@ -1282,7 +1286,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odeNavStructureProperties>
   <odePagStructures>
     <odePagStructure>
-      <odePageId>page-mpzahzra-d8vqkl152</odePageId>
+      <odePageId>page-mpzfj6y5-16ucuz7jv</odePageId>
       <odeBlockId>block-mpxtnlv6-3uedcofw8</odeBlockId>
       <blockName>Actividad</blockName>
       <iconName></iconName>
@@ -1311,7 +1315,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzra-d8vqkl152</odePageId>
+          <odePageId>page-mpzfj6y5-16ucuz7jv</odePageId>
           <odeBlockId>block-mpxtnlv6-3uedcofw8</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-br14fv1wj</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -1343,7 +1347,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odeComponents>
     </odePagStructure>
     <odePagStructure>
-      <odePageId>page-mpzahzra-d8vqkl152</odePageId>
+      <odePageId>page-mpzfj6y5-16ucuz7jv</odePageId>
       <odeBlockId>block-mpxtnlv6-aqux9ujrw</odeBlockId>
       <blockName>Criterios de Evaluación</blockName>
       <iconName></iconName>
@@ -1372,7 +1376,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzra-d8vqkl152</odePageId>
+          <odePageId>page-mpzfj6y5-16ucuz7jv</odePageId>
           <odeBlockId>block-mpxtnlv6-aqux9ujrw</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-nyapkw3g5</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -1398,7 +1402,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odeComponents>
     </odePagStructure>
     <odePagStructure>
-      <odePageId>page-mpzahzra-d8vqkl152</odePageId>
+      <odePageId>page-mpzfj6y5-16ucuz7jv</odePageId>
       <odeBlockId>block-mpxtnlv6-j34dwdrnz</odeBlockId>
       <blockName>Herramienta de Evaluación</blockName>
       <iconName></iconName>
@@ -1427,7 +1431,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzra-d8vqkl152</odePageId>
+          <odePageId>page-mpzfj6y5-16ucuz7jv</odePageId>
           <odeBlockId>block-mpxtnlv6-j34dwdrnz</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-mqnk3yg23</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -1456,7 +1460,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odePagStructures>
 </odeNavStructure>
 <odeNavStructure>
-  <odePageId>page-mpzahzrb-mpu409tyk</odePageId>
+  <odePageId>page-mpzfj6y7-r2uiu5uie</odePageId>
   <odeParentPageId></odeParentPageId>
   <pageName>Final Task</pageName>
   <odeNavStructureOrder>4</odeNavStructureOrder>
@@ -1492,7 +1496,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odeNavStructureProperties>
   <odePagStructures>
     <odePagStructure>
-      <odePageId>page-mpzahzrb-mpu409tyk</odePageId>
+      <odePageId>page-mpzfj6y7-r2uiu5uie</odePageId>
       <odeBlockId>block-mpxtnlv6-7xbhch5hv</odeBlockId>
       <blockName>Oral presentation</blockName>
       <iconName></iconName>
@@ -1521,7 +1525,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzrb-mpu409tyk</odePageId>
+          <odePageId>page-mpzfj6y7-r2uiu5uie</odePageId>
           <odeBlockId>block-mpxtnlv6-7xbhch5hv</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-dmqzhpdph</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -1550,7 +1554,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odeComponents>
     </odePagStructure>
     <odePagStructure>
-      <odePageId>page-mpzahzrb-mpu409tyk</odePageId>
+      <odePageId>page-mpzfj6y7-r2uiu5uie</odePageId>
       <odeBlockId>block-mpxtnlv6-mc60j6eq8</odeBlockId>
       <blockName>Criterios de Evaluación</blockName>
       <iconName></iconName>
@@ -1579,7 +1583,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzrb-mpu409tyk</odePageId>
+          <odePageId>page-mpzfj6y7-r2uiu5uie</odePageId>
           <odeBlockId>block-mpxtnlv6-mc60j6eq8</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-ha34qczqo</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -1606,7 +1610,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odeComponents>
     </odePagStructure>
     <odePagStructure>
-      <odePageId>page-mpzahzrb-mpu409tyk</odePageId>
+      <odePageId>page-mpzfj6y7-r2uiu5uie</odePageId>
       <odeBlockId>block-mpxtnlv6-cvkyjb33j</odeBlockId>
       <blockName>Herramienta de Evaluación</blockName>
       <iconName></iconName>
@@ -1635,7 +1639,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzrb-mpu409tyk</odePageId>
+          <odePageId>page-mpzfj6y7-r2uiu5uie</odePageId>
           <odeBlockId>block-mpxtnlv6-cvkyjb33j</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-39e7zy2yw</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -1664,7 +1668,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odePagStructures>
 </odeNavStructure>
 <odeNavStructure>
-  <odePageId>page-mpzahzrc-m2r573v2w</odePageId>
+  <odePageId>page-mpzfj6y8-qi09aoloc</odePageId>
   <odeParentPageId></odeParentPageId>
   <pageName>Guía didáctica</pageName>
   <odeNavStructureOrder>5</odeNavStructureOrder>
@@ -1700,7 +1704,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odeNavStructureProperties>
   <odePagStructures>
     <odePagStructure>
-      <odePageId>page-mpzahzrc-m2r573v2w</odePageId>
+      <odePageId>page-mpzfj6y8-qi09aoloc</odePageId>
       <odeBlockId>block-mpxtnlv6-hnn36pqf6</odeBlockId>
       <blockName>Elementos</blockName>
       <iconName></iconName>
@@ -1729,7 +1733,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzrc-m2r573v2w</odePageId>
+          <odePageId>page-mpzfj6y8-qi09aoloc</odePageId>
           <odeBlockId>block-mpxtnlv6-hnn36pqf6</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv6-4b0pnj5x6</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -1755,7 +1759,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odeComponents>
     </odePagStructure>
     <odePagStructure>
-      <odePageId>page-mpzahzrc-m2r573v2w</odePageId>
+      <odePageId>page-mpzfj6y8-qi09aoloc</odePageId>
       <odeBlockId>block-mpxtnlv6-ntgpruxbr</odeBlockId>
       <blockName>File Attachments</blockName>
       <iconName>assignment</iconName>
@@ -1784,7 +1788,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzrc-m2r573v2w</odePageId>
+          <odePageId>page-mpzfj6y8-qi09aoloc</odePageId>
           <odeBlockId>block-mpxtnlv6-ntgpruxbr</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv7-3qh9ida2v</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -1816,8 +1820,8 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odePagStructures>
 </odeNavStructure>
 <odeNavStructure>
-  <odePageId>page-mpzahzre-wn1903vhk</odePageId>
-  <odeParentPageId>page-mpzahzrc-m2r573v2w</odeParentPageId>
+  <odePageId>page-mpzfj6yb-y0l5eis12</odePageId>
+  <odeParentPageId>page-mpzfj6y8-qi09aoloc</odeParentPageId>
   <pageName>Temporalización</pageName>
   <odeNavStructureOrder>0</odeNavStructureOrder>
   <odeNavStructureProperties>
@@ -1852,7 +1856,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odeNavStructureProperties>
   <odePagStructures>
     <odePagStructure>
-      <odePageId>page-mpzahzre-wn1903vhk</odePageId>
+      <odePageId>page-mpzfj6yb-y0l5eis12</odePageId>
       <odeBlockId>block-mpxtnlv7-nnlm1wkv8</odeBlockId>
       <blockName></blockName>
       <iconName></iconName>
@@ -1881,7 +1885,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzre-wn1903vhk</odePageId>
+          <odePageId>page-mpzfj6yb-y0l5eis12</odePageId>
           <odeBlockId>block-mpxtnlv7-nnlm1wkv8</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv7-534a7qthu</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -1906,7 +1910,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odeComponents>
     </odePagStructure>
     <odePagStructure>
-      <odePageId>page-mpzahzre-wn1903vhk</odePageId>
+      <odePageId>page-mpzfj6yb-y0l5eis12</odePageId>
       <odeBlockId>block-mpxtnlv7-u9zyzadly</odeBlockId>
       <blockName>Mapa mental</blockName>
       <iconName>assignment</iconName>
@@ -1935,7 +1939,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzre-wn1903vhk</odePageId>
+          <odePageId>page-mpzfj6yb-y0l5eis12</odePageId>
           <odeBlockId>block-mpxtnlv7-u9zyzadly</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv7-6pk878xwi</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -1965,8 +1969,8 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odePagStructures>
 </odeNavStructure>
 <odeNavStructure>
-  <odePageId>page-mpzahzrg-k3bsv97df</odePageId>
-  <odeParentPageId>page-mpzahzrc-m2r573v2w</odeParentPageId>
+  <odePageId>page-mpzfj6yd-iymcgpkdb</odePageId>
+  <odeParentPageId>page-mpzfj6y8-qi09aoloc</odeParentPageId>
   <pageName>Recursos web</pageName>
   <odeNavStructureOrder>1</odeNavStructureOrder>
   <odeNavStructureProperties>
@@ -2001,7 +2005,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odeNavStructureProperties>
   <odePagStructures>
     <odePagStructure>
-      <odePageId>page-mpzahzrg-k3bsv97df</odePageId>
+      <odePageId>page-mpzfj6yd-iymcgpkdb</odePageId>
       <odeBlockId>block-mpxtnlv7-tqj7xm2lo</odeBlockId>
       <blockName>Symbaloo</blockName>
       <iconName></iconName>
@@ -2030,7 +2034,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzrg-k3bsv97df</odePageId>
+          <odePageId>page-mpzfj6yd-iymcgpkdb</odePageId>
           <odeBlockId>block-mpxtnlv7-tqj7xm2lo</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv7-efb7g2bjn</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -2060,8 +2064,8 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odePagStructures>
 </odeNavStructure>
 <odeNavStructure>
-  <odePageId>page-mpzahzrh-lv3vck0o2</odePageId>
-  <odeParentPageId>page-mpzahzrc-m2r573v2w</odeParentPageId>
+  <odePageId>page-mpzfj6ye-30i5wj9it</odePageId>
+  <odeParentPageId>page-mpzfj6y8-qi09aoloc</odeParentPageId>
   <pageName>Problemas técnicos</pageName>
   <odeNavStructureOrder>2</odeNavStructureOrder>
   <odeNavStructureProperties>
@@ -2096,7 +2100,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odeNavStructureProperties>
   <odePagStructures>
     <odePagStructure>
-      <odePageId>page-mpzahzrh-lv3vck0o2</odePageId>
+      <odePageId>page-mpzfj6ye-30i5wj9it</odePageId>
       <odeBlockId>block-mpxtnlv7-fr066p0yh</odeBlockId>
       <blockName></blockName>
       <iconName></iconName>
@@ -2125,7 +2129,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzrh-lv3vck0o2</odePageId>
+          <odePageId>page-mpzfj6ye-30i5wj9it</odePageId>
           <odeBlockId>block-mpxtnlv7-fr066p0yh</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv7-iovw2vjqp</odeIdeviceId>
           <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
@@ -2150,7 +2154,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odeComponents>
     </odePagStructure>
     <odePagStructure>
-      <odePageId>page-mpzahzrh-lv3vck0o2</odePageId>
+      <odePageId>page-mpzfj6ye-30i5wj9it</odePageId>
       <odeBlockId>block-mpxtnlv7-mq30p9thf</odeBlockId>
       <blockName>Posibles problemas técnicos</blockName>
       <iconName></iconName>
@@ -2179,7 +2183,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzrh-lv3vck0o2</odePageId>
+          <odePageId>page-mpzfj6ye-30i5wj9it</odePageId>
           <odeBlockId>block-mpxtnlv7-mq30p9thf</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv7-ohx1tc66s</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -2210,7 +2214,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odePagStructures>
 </odeNavStructure>
 <odeNavStructure>
-  <odePageId>page-mpzahzrj-la30r6wgd</odePageId>
+  <odePageId>page-mpzfj6yg-rkogvjcho</odePageId>
   <odeParentPageId></odeParentPageId>
   <pageName>Créditos</pageName>
   <odeNavStructureOrder>6</odeNavStructureOrder>
@@ -2246,7 +2250,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
   </odeNavStructureProperties>
   <odePagStructures>
     <odePagStructure>
-      <odePageId>page-mpzahzrj-la30r6wgd</odePageId>
+      <odePageId>page-mpzfj6yg-rkogvjcho</odePageId>
       <odeBlockId>block-mpxtnlv7-c2dq7etc8</odeBlockId>
       <blockName>Créditos</blockName>
       <iconName>technology</iconName>
@@ -2275,7 +2279,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzrj-la30r6wgd</odePageId>
+          <odePageId>page-mpzfj6yg-rkogvjcho</odePageId>
           <odeBlockId>block-mpxtnlv7-c2dq7etc8</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv7-gzgy5z0or</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
@@ -2322,7 +2326,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odeComponents>
     </odePagStructure>
     <odePagStructure>
-      <odePageId>page-mpzahzrj-la30r6wgd</odePageId>
+      <odePageId>page-mpzfj6yg-rkogvjcho</odePageId>
       <odeBlockId>block-mpxtnlv7-8t48jyfc3</odeBlockId>
       <blockName>Descargar archivo fuente</blockName>
       <iconName></iconName>
@@ -2351,7 +2355,7 @@ Durante el proceso, el alumnado trabaja con recursos tecnológicos como tablets,
       </odePagStructureProperties>
       <odeComponents>
         <odeComponent>
-          <odePageId>page-mpzahzrj-la30r6wgd</odePageId>
+          <odePageId>page-mpzfj6yg-rkogvjcho</odePageId>
           <odeBlockId>block-mpxtnlv7-8t48jyfc3</odeBlockId>
           <odeIdeviceId>idevice-mpxtnlv7-m4a39y0ok</odeIdeviceId>
           <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
